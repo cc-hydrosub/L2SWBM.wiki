@@ -12,3 +12,6 @@ This is the leave one out analysis showing its effects on the 95% range of the L
 
 ![](https://github.com/cc-hydrosub/L2SWBM/blob/master/results/May%202018%20Lake%20Ontario%20runoff/Leave_one_out_analysis.PNG)
 
+Daily runoff from the different models in both 2017 and 2018, this shows the anomalous behaviour of the LBRM starting in mid-April of 2018:
+
+![](https://github.com/cc-hydrosub/L2SWBM/blob/master/results/May%202018%20Lake%20Ontario%20runoff/Dialy_runoff_comparison.PNG)
