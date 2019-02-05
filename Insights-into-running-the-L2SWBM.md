@@ -1,4 +1,3 @@
-# Insights into running the L2SWBM
 
 ## Open Questions:
 
