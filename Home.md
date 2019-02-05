@@ -10,7 +10,7 @@ More information on the L2SWBM can be found here: Smith, J.P. and Gronewold, A.D
 
 # Current research activities
 
-## Insights in running the L2SWBM
+## [Insights into running the L2SWBM](https://github.com/cc-hydrosub/L2SWBM/wiki/Insights-into-running-the-L2SWBM)
 
 Questions about how we can run the L2SWBM differently based on prior knowledge of the inputs.
 
