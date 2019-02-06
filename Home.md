@@ -22,7 +22,7 @@ The runoff value from the LRBM model for May 2018 was much higher than the other
 
 There is consistent difference between the residual NBS and AHPS component NBS in certain months on certain lakes.
 
-## Comparison of coordinated outflows and L2SWBM ranges
+## [Comparison of coordinated outflows and L2SWBM ranges](https://github.com/cc-hydrosub/L2SWBM/wiki/Comparison-of-coordinated-outflows-and-L2SWBM-ranges)
 
 Certain lake outflows are consistently on the extreme edge of the L2SWBM 95% ranges.
 
