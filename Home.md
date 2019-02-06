@@ -18,7 +18,7 @@ Questions about how we can run the L2SWBM differently based on prior knowledge o
 
 The runoff value from the LRBM model for May 2018 was much higher than the other models.
 
-## Difference between the residual NBS and AHPS component NBS
+## [Difference between the residual NBS and AHPS component NBS](https://github.com/cc-hydrosub/L2SWBM/wiki/Difference-between-the-residual-NBS-and-AHPS-component-NBS)
 
 There is consistent difference between the residual NBS and AHPS component NBS in certain months on certain lakes.
 
