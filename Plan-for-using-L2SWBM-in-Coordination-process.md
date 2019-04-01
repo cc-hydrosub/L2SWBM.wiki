@@ -1,0 +1,1 @@
+Notes on a plan for (a) further develop L2SWBM, and (b) use L2SWBM for coordination.
