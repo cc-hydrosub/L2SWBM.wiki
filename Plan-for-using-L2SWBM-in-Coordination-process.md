@@ -25,3 +25,4 @@ Note that some of these would require significant coding to either adapt the cur
 2. How do we handle data that change (version control?)
 3. Do we change how results are communicated?
 4. Does evaluating results from routine annual coordination runs of L2SWBM become a primary focus of our spring Hydrology Subcommittee meetings, so that the end result is a final coordinated NBS to present to the CC each spring meeting?
+5. Do we need to write a "plain language" summary for the model results that we share with the public? (in addition to including a link to the papers that Drew/Joe wrote and potentially this GitHub site)
