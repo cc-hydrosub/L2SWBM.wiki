@@ -10,13 +10,13 @@ How would the different methods of measuring Detroit River flow compare to the L
 
 Working with the config file (JPS):
 
-If we set Outflow Bias to TRUE
+**If we set Outflow Bias to TRUE**
 
 Outflow estimate ~ Normal(True Value + Bias Term, Precision) # Precision derived from a vague prior
 
 Bias Term ~ Normal(0, Bias Precision) # Bias Precision derived recommendations from Jacob
 
-If we set Outflow Bias to FALSE
+**If we set Outflow Bias to FALSE**
 
 Outflow estimate ~ Normal(True Value, Precision) # Precision derived recommendations from Jacob
 
@@ -24,10 +24,12 @@ True Value has a prior based on historical data
 
 End working with the config file (JPS)
 
-Outflow bias = TRUE
+
+
+Flow graph using Outflow bias = TRUE:
 
 ![](https://github.com/cc-hydrosub/L2SWBM/blob/master/results/Comparison%20of%20coordinated%20outflows%20and%20L2SWBM%20ranges/Flow_absolute-2018.png)
 
-Outflow bias = FALSE
+Flow graph using Outflow bias = FALSE (sorry the scales aren't exactly the same):
 
-![https://github.com/cc-hydrosub/L2SWBM/blob/master/results/201903_NoOutflowBias/Flow_absolute_2018-2019.png](https://github.com/cc-hydrosub/L2SWBM/blob/master/results/201903_NoOutflowBias/Flow_absolute_2018-2019.png)
+![https://github.com/cc-hydrosub/L2SWBM/blob/master/results/201903_NoOutflowBias/Flow_absolute_2018.png](https://github.com/cc-hydrosub/L2SWBM/blob/master/results/201903_NoOutflowBias/Flow_absolute_2018.png)
