@@ -24,5 +24,10 @@ True Value has a prior based on historical data
 
 End working with the config file (JPS)
 
+Outflow bias = TRUE
 
 ![](https://github.com/cc-hydrosub/L2SWBM/blob/master/results/Comparison%20of%20coordinated%20outflows%20and%20L2SWBM%20ranges/Flow_absolute-2018.png)
+
+Outflow bias = FALSE
+
+![https://github.com/cc-hydrosub/L2SWBM/blob/master/results/201903_NoOutflowBias/Flow_absolute_2018-2019.png](https://github.com/cc-hydrosub/L2SWBM/blob/master/results/201903_NoOutflowBias/Flow_absolute_2018-2019.png)
