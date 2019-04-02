@@ -2,7 +2,7 @@ Notes on a plan for (a) further develop L2SWBM, and (b) use L2SWBM for coordinat
 
 Investigate alternative approaches to running L2SWBM:
 - Run L2SWBM as we have been doing
-* * Use GLHMD as dataset for priors
+ * Use GLHMD as dataset for priors
 -- Use all datasets for likelihood functions
 -- use dH uncertainty (LMF has been using 5 mm)
 -- don't include bias term in analyzing outflow estimate inputs
