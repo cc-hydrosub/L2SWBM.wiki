@@ -8,7 +8,7 @@ How would the different methods of measuring Detroit River flow compare to the L
 
 ## Results:
 
-Working with the config file (JPS):
+--Working with the config file (JPS):--
 
 **If we set Outflow Bias to TRUE**
 
@@ -22,7 +22,7 @@ Outflow estimate ~ Normal(True Value, Precision) # Precision derived recommendat
 
 True Value has a prior based on historical data
 
-End working with the config file (JPS)
+--End working with the config file (JPS)--
 
 
 
