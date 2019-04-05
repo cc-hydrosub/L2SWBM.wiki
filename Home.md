@@ -10,7 +10,7 @@ More information on the L2SWBM can be found here: Smith, J.P. and Gronewold, A.D
 
 # Current research activities
 
-## Plan for using L2SWBM in Coordination process
+##  [Plan for using L2SWBM in Coordination process](https://github.com/cc-hydrosub/L2SWBM/wiki/Plan-for-using-L2SWBM-in-Coordination-process)
 
 Notes on a plan for (a) further develop L2SWBM, and (b) use L2SWBM for coordination.
 
