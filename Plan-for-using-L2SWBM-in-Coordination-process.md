@@ -14,6 +14,7 @@ Note that some of these would require significant coding to either adapt the cur
 5. Run L2SWBM using NBS, rather than components. 
     * Run an alternative version of L2SWBM that has the water balance equation NBS = Qout - Qin + dH +-DIV.
     * Then another alternative version of L2SWBM that closes the water balance NBS = P + R - E to get components. In this run, use the NBS from the first run as the prior.
+    ** Lauren talked with Drew about this concept. It sounds like it will be worth investigating running the model using NBS for the water balance equation, but he recommends not making it a 2-step process as described above. Instead, he suggests sampling from two equations at the same time (nested structure). The two equations would be dH = NBS + Qin - Qout +-Div  + error and NBS = P + R - E.
 
 ## 2. Run the L2SWBM using approaches/models identified in (1). Evaluate, for each experiment:
 1. How well does the model close the water balance?
