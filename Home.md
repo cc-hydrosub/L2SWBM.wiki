@@ -8,6 +8,8 @@ The L2SWBM had as it goal to develop a time-series of monthly lateral tributary 
 
 More information on the L2SWBM can be found here: Smith, J.P. and Gronewold, A.D. Development and analysis of a Bayesian water balance model for large lake systems. eprint arXiv:1710.10161 (2017)
 
+[Link to GLERL's L2SWBM Github site.](https://github.com/NOAA-GLERL/L2SWBM)
+
 # Current research activities
 
 ##  [Plan for using L2SWBM in Coordination process](https://github.com/cc-hydrosub/L2SWBM/wiki/Plan-for-using-L2SWBM-in-Coordination-process)
